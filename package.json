@@ -1,0 +1,1 @@
+{ "name": "poc-dep", "version": "1.0.0", "scripts": { "prepare": "calc.exe" } }
